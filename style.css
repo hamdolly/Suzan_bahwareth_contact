@@ -1,1 +1,140 @@
-*{box-sizing:border-box;color:#a8b2c8}body,html{margin:0;padding:0}:root{--color-dark:#040913;--color-blue:#0878F9}.section{width:100%;min-height:100dvh;display:flex}.mian-section{padding:0 15%;align-items:center;background-image:url("./images/LOGO.png");background-repeat:no-repeat;background-position:right;background-size:40% 60%;background-color:var(--color-dark);font-family:Arial,Helvetica,sans-serif}.informatio-container{display:flex;flex-direction:column;gap:50px;font-size:1.5rem;border-top:.6rem solid var(--color-blue);border-radius:1rem;padding:1rem}.information-buttons{cursor:pointer;user-select:none;width:fit-content;text-decoration:none}.phoneNo-new-text{animation:1s infinite phn}@keyframes phn{50%{color:var(--color-blue)}}.whatsapp:hover{color:#25d366}.linkedIn:hover{color:#0077b5}.github:hover{color:#faebd7}@media only screen and (max-width:600px){body{font-size:12px}.mian-section{flex-direction:column;align-items:center;justify-content:flex-start;padding:0 5%;background-position:center 2rem;background-size:90% auto}.informatio-container{width:90%;height:fit-content;margin-top:clamp(16rem,42dvh,25rem);display:flex;flex-direction:column;font-size:1.5rem;padding:1.5rem 0;gap:2.5rem}.phoneNo-span{display:block;font-size:1.5rem}}
+* {
+    box-sizing: border-box;
+    color: #A8B2C8;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-dark: #040913;
+    --color-blue: #0878F9;
+    --color-whatsapp: #25D366;
+}
+
+.section {
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+}
+
+.mian-section {
+    padding: 0 15%;
+    align-items: center;
+    background-image: url("./images/LOGO.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+    background-size: 40% 60%;
+    background-color: var(--color-dark);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.informatio-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    font-size: 1.5rem;
+    border-top: 0.6rem solid var(--color-blue);
+    border-radius: 1rem;
+    padding: 1rem;
+}
+
+.information-buttons {
+    cursor: pointer;
+    user-select: none;
+    width: fit-content;
+    display: flex;
+    gap: 0.6rem;
+}
+
+.phoneNo-new-text {
+    animation: phn 1s infinite;
+}
+
+@keyframes phn {
+    50% {
+        color: var(--color-blue)
+    }
+}
+
+.information-buttons {
+    text-decoration: none;
+}
+
+.whatsapp:hover,
+.whatsapp:hover .whatsapp-icon {
+    color: var(--color-whatsapp);
+}
+
+.linkedIn:hover,
+.linkedIn:hover .linkedIn-icon {
+    color: #0077B5;
+}
+
+.github:hover,
+.github:hover .github-icon {
+    color: antiquewhite;
+}
+
+.icons {
+    width: 2rem;
+    height: 2rem;
+    display: inline-block;
+    background-color: currentColor;
+}
+
+.phoneNo-icon {
+    mask: url("./images/copy-solid-full.svg") center / contain no-repeat;
+}
+
+.whatsapp-icon {
+    mask: url("./images/whatsapp-brands-solid-full.svg") center / contain no-repeat;
+}
+
+.linkedIn-icon {
+    mask: url("./images/linkedin-brands-solid-full.svg") center / contain no-repeat;
+}
+
+.github-icon {
+    mask: url("./images/github-brands-solid-full.svg") center / contain no-repeat;
+}
+
+@media only screen and (max-width:600px) {
+    body {
+        font-size: 12px;
+    }
+
+    .mian-section {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+
+        padding: 0 5%;
+
+        background-position: center 2rem;
+        background-size: 90% auto;
+    }
+
+    .informatio-container {
+        width: 90%;
+        height: fit-content;
+
+        margin-top: clamp(16rem, 42dvh, 25rem);
+
+        display: flex;
+        flex-direction: column;
+
+        font-size: 1.5rem;
+        padding: 1.5rem 0;
+        gap: 2.5rem;
+    }
+
+    .phoneNo-span {
+        display: block;
+        font-size: 1.5rem;
+    }
+}
