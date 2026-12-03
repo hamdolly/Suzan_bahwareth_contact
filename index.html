@@ -1,47 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Ahmad Awlaqi</title>
+    <title>الحجز | Reservations</title>
 </head>
 
 <body>
-    <section class="section mian-section">
-        <div class="line"></div>
-        <div class="informatio-container">
-            <div id="phoneNo" class="information-buttons phoneNo">
-                Phone number: <span class="phoneNo-span">+966 54 411 2969</span>
-                <span class="icons phoneNo-icon"></span>
+    <main class="layout">
+        <section class="brand" aria-label="شعار الإرشاد الأسري">
+            <img src="./images/family-logo.svg" alt="شعار الإرشاد الأسري">
+        </section>
+        <section class="booking" aria-labelledby="booking-title">
+            <div class="booking-content">
+                <header>
+                    <span class="eyebrow" lang="en">RESERVATIONS</span>
+                    <h1 id="booking-title">للحجز والاستفسار</h1>
+                    <p>اختر وسيلة التواصل المناسبة لك</p>
+                </header>
+                <div class="links">
+                    <a href="https://wa.me/qr/ZBYRBE3X2ZY2L1" target="_blank" rel="noopener noreferrer"
+                        class="booking-link whatsapp">
+                        <span class="icon-box"><span class="icons whatsapp-icon"></span></span>
+                        <span class="link-text"><strong>واتساب</strong><small lang="en">WhatsApp</small></span>
+                        <span class="arrow" aria-hidden="true">←</span>
+                    </a>
+                    <a href="https://referral.labayh.net/ar/consultants/66815ecbcf7f24001114aa9a" target="_blank"
+                        rel="noopener noreferrer" class="booking-link labayh">
+                        <span class="icon-box"><span class="icons labayh-icon"></span></span>
+                        <span class="link-text"><strong>تطبيق لبيه</strong><small lang="en">Labayh</small></span>
+                        <span class="arrow" aria-hidden="true">←</span>
+                    </a>
+                </div>
             </div>
-            <a href="https://wa.me/qr/ZBYRBE3X2ZY2L1" target="_blank" class="information-buttons whatsapp">
-                Whatsapp
-                <span class="icons whatsapp-icon"></span>
-            </a>
-            <a href="https://linkedin.com/in/ahmad-hassan-3a37b425b" target="_blank"
-                class="information-buttons linkedIn">
-                LinkedIn
-                <span class="icons linkedIn-icon"></span>
-            </a>
-            <a href="https://github.com/hamdolly" target="_blank" class="information-buttons github">
-                GitHub
-                <span class="icons github-icon"></span>
-            </a>
-        </div>
-    </section>
-
-    <script>
-        var phoneNo = document.getElementById("phoneNo")
-        phoneNo.onclick = () => {
-            navigator.clipboard.writeText("+966544112969")
-            phoneNo.innerHTML = "<span class='phoneNo-new-text'>Phone number copied</span>"
-            setTimeout(() => phoneNo.innerHTML = 'Phone number: <span class="phoneNo-span">+966 544 112 969</span> <span class="icons phoneNo-icon"></span>', 2000)
-        }
-    </script>
-
+        </section>
+    </main>
 </body>
 
 </html>
